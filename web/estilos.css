@@ -1,6 +1,6 @@
 h1, h2 {
     font-family: sans-serif;
-    color: blue;
+    color: darkblue;
 }
 
 p {
@@ -17,4 +17,33 @@ p {
 .noticia.destacada {
     border: 1px solid red;
     background-color: #F3F2DA;
+}
+
+#principal {
+    background-color: #0044cc;
+    color: white;
+    text-align: center;
+}
+
+nav a {
+    text-transform: uppercase;
+    text-decoration: none;
+    color: black;
+}
+
+nav a:hover {
+    color: red;
+}
+
+a[title="W3C"] {
+    color: green;
+    font-weight: bold;
+}
+
+a:visited {
+    color: violet;
+}
+
+a:active {
+    color: orange;
 }
