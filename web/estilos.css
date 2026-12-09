@@ -3,6 +3,11 @@ h1, h2 {
     color: darkblue;
 }
 
+body, p, li {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
 p {
     line-height: 1.6;
     color: #333;
@@ -46,4 +51,16 @@ a:visited {
 
 a:active {
     color: orange;
+}
+
+h1::before{
+    content: "🌐 ";
+}
+
+h1::after{
+    content: " 🌐";
+}
+
+.noticia::first-letter{
+    font-size: 2rem;
 }
